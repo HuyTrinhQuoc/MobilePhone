@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="/Mobiphone/addProduct" method="post" enctype="multipart/form-data">
+    Tên SP: <input type="text" name="title" required> <br>
+    Giá: <input type="number" name="price" required> <br>
+    Loại: 
+    <select name="type">
+        <option value="Iphone">Iphone</option>
+        <option value="Ipad">Ipad</option>
+        <option value="Watch">Watch</option>
+        <option value="Mac">Mac</option>
+    </select> <br>
+    
+    Hình ảnh: <input type="file" name="imageFile" required> <br>
+    
+    <button type="submit">Thêm sản phẩm</button>
+</form>
+</body>
+</html>

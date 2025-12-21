@@ -10,92 +10,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
     <!-- Bootstrap CSS v5.2.1 -->
-    <link href="../assets/css/bootstrap.css" rel="stylesheet">
+    <link href="frontend/assets/css/bootstrap.css" rel="stylesheet">
     <!-- custom css -->
-    <link href="../assets/css/main-style.css" rel="stylesheet">
-    <link href="../assets/css/brands-style.css" rel="stylesheet">
+    <link href="frontend/assets/css/main-style.css" rel="stylesheet">
+    <link href="frontend/assets/css/brands-style.css" rel="stylesheet">
     <!-- favicon -->
-    <link rel="shortcut icon" href="../assets/images/icon/main/logo.svg" type="image/x-icon">
+    <link rel="shortcut icon" href="frontend/assets/images/icon/main/logo.svg" type="image/x-icon">
     <!-- bootstrap icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <div class="loader-div">
-        <div class="loader"></div>
-    </div>
-
-    <!-- navigation bar -->
-    <nav class="navbar-custom navbar navbar-expand-lg navbar-dark sticky-top ">
-        <div class="container pt-2 pb-1">
-            <a class="navbar-brand fw-bold" href="../index.jsp">
-                <img src="../assets/images/icon/main/logo.svg" class="me-1" alt="LOGO" height="30"
-                    class="d-inline-block align-text-top">
-                NEW TECH
-            </a>
-
-            <button class="navbar-toggler shadow-none p-0" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
-                aria-label="Toggle navigation">
-                <span class="btn btn-dark fs-7">MENU</span>
-            </button>
-
-            <div class="offcanvas offcanvas-custom offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
-                aria-labelledby="offcanvasDarkNavbarLabel">
-
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title text-uppercase fw-bold fs-3" id="offcanvasDarkNavbarLabel">Menu</h5>
-                    <button type="button" class="btn-close btn-close-black" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
-                </div>
-
-                <div class="offcanvas-body nav-underline">
-                    <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4 fs-7">
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="../index.jsp">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="new.jsp">New</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="shop.jsp">Shop</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase active" aria-current="page" href="brands.jsp">Brands</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="login.jsp">Log in</a>
-                        </li>
-
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="wishlist.jsp">Wish List</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="cart.jsp">Cart</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="profile.jsp">Profile</a>
-                        </li>
-                    </ul>
-                    <div class="d-flex align-items-center gap-2">
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="wishlist.jsp">
-                            <img src="../assets/images/icon/main/wishlist.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                            <span class="position-absolute translate-middle-x p-6 bg-danger rounded-circle"></span>
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="cart.jsp">
-                            <img src="../assets/images/icon/main/cart.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="profile.jsp">
-                            <img src="../assets/images/icon/main/profile.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
+      <!-- navigation bar -->
+	<jsp:include page="/frontend/pages/header.jsp" />
 
     <!-- main section -->
     <main class="main-content">
@@ -108,7 +35,7 @@
 
                 <button class="btn h-100 rounded-pill position-absolute start-100 translate-end-x px-3 py-2"
                     type="submit">
-                    <img src="../assets/images/icon/main/search.svg" alt="search" height="21"
+                    <img src="frontend/assets/images/icon/main/search.svg" alt="search" height="21"
                         style="filter: invert(1);">
                 </button>
             </form>
@@ -349,10 +276,10 @@
             <div class=" col-sm-12 col-md-12 col-lg-9 col-xl-8" style="height: 35px;"></div>
             <div class="payments-div col-sm-12 col-md-12 col-lg-3 col-xl-4 d-flex align-items-center 
                         justify-content-center justify-content-lg-end mt-4 mt-lg-0 gap-3 translate-end-y">
-                <img src="../assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
-                <img src="../assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
-                <img src="../assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
-                <img src="../assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
+                <img src="frontend/assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
+                <img src="frontend/assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
+                <img src="frontend/assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
+                <img src="frontend/assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
             </div>
         </div>
 
@@ -366,14 +293,14 @@
     </footer>
 
     <!-- Bootstrap JavaScript Libraries -->
-    <script src="../assets/js/bootstrap.bundle.js" crossorigin=" anonymous"></script>
+    <script src="frontend/assets/js/bootstrap.bundle.js" crossorigin=" anonymous"></script>
 
     <!-- loader js -->
-    <script src="../assets/js/loader.js"></script>
+    <script src="frontend/assets/js/loader.js"></script>
 
     <!-- scroll smoother -->
     <script src="https://unpkg.com/lenis@1.1.19/dist/lenis.min.js"></script>
-    <script src="../assets/js/smoothscroll.js"></script>
+    <script src="frontend/assets/js/smoothscroll.js"></script>
 </body>
 
 </html>

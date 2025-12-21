@@ -1,4 +1,4 @@
-package DAO;
+package dao;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -17,8 +17,7 @@ public class ConnectDB {
  
             Class.forName("com.mysql.cj.jdbc.Driver"); 
 
-            conn = DriverManager.getConnection(URL, USER, PASSWORD);
-            System.out.println("Kết nối MySQL thành công!");
+            conn = DriverManager.getConnection(URL, USER, PASSWORD);          
 
         } catch (ClassNotFoundException e) {
             System.out.println("Thiếu thư viện JDBC MySQL!");

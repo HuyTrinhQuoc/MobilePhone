@@ -4,98 +4,25 @@
 <html lang="en">
 
 <head>
-    <title>Shop | New Tech</title>
+    <title>New On New Tech</title>
     <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
     <!-- Bootstrap CSS v5.2.1 -->
-    <link href="../assets/css/bootstrap.css" rel="stylesheet">
+    <link href="frontend/assets/css/bootstrap.css" rel="stylesheet">
     <!-- custom css -->
-    <link href="../assets/css/main-style.css" rel="stylesheet">
-    <link href="../assets/css/shop-style.css" rel="stylesheet">
+    <link href="frontend/assets/css/main-style.css" rel="stylesheet">
+    <link href="frontend/assets/css/new-style.css" rel="stylesheet">
     <!-- favicon -->
-    <link rel="shortcut icon" href="../assets/images/icon/main/logo.svg" type="image/x-icon">
+    <link rel="shortcut icon" href="frontend/assets/images/icon/main/logo.svg" type="image/x-icon">
     <!-- bootstrap icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <div class="loader-div">
-        <div class="loader"></div>
-    </div>
-
     <!-- navigation bar -->
-    <nav class="navbar-custom navbar navbar-expand-lg navbar-dark sticky-top ">
-        <div class="container pt-2 pb-1">
-            <a class="navbar-brand fw-bold" href="../index.html">
-                <img src="../assets/images/icon/main/logo.svg" class="me-1" alt="LOGO" height="30"
-                    class="d-inline-block align-text-top">
-                NEW TECH
-            </a>
-
-            <button class="navbar-toggler shadow-none p-0" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
-                aria-label="Toggle navigation">
-                <span class="btn btn-dark fs-7">MENU</span>
-            </button>
-
-            <div class="offcanvas offcanvas-custom offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
-                aria-labelledby="offcanvasDarkNavbarLabel">
-
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title text-uppercase fw-bold fs-3" id="offcanvasDarkNavbarLabel">Menu</h5>
-                    <button type="button" class="btn-close btn-close-black" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
-                </div>
-
-                <div class="offcanvas-body nav-underline">
-                    <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4 fs-7">
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="../index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="new.html">New</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase active" aria-current="page" href="shop.html">Shop</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="brands.html">Brands</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="login.html">Log in</a>
-                        </li>
-
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="wishlist.html">Wish List</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="cart.html">Cart</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="profile.html">Profile</a>
-                        </li>
-                    </ul>
-                    <div class="d-flex align-items-center gap-2">
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="wishlist.html">
-                            <img src="../assets/images/icon/main/wishlist.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                            <span class="position-absolute translate-middle-x p-6 bg-danger rounded-circle"></span>
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="cart.html">
-                            <img src="../assets/images/icon/main/cart.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="profile.html">
-                            <img src="../assets/images/icon/main/profile.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
+	<jsp:include page="/frontend/pages/header.jsp" />
 
     <!-- main content -->
     <main class="main-content">
@@ -108,8 +35,7 @@
 
                 <button class="btn h-100 rounded-pill position-absolute start-100 translate-end-x px-3 py-2"
                     type="submit">
-                    <img src="../assets/images/icon/main/search.svg" alt="search" height="21"
-                        style="filter: invert(1);">
+                    <img src="frontend/assets/images/icon/main/search.svg" alt="search" height="21" style="filter: invert(1);">
                 </button>
             </form>
         </div>
@@ -123,11 +49,11 @@
                 <div class="quick-menu btn-group gap-2 col-12 mb-2 mb-lg-0 col-lg-7 overflow-x-scroll overflow-y-hidden rounded-0"
                     id="quickMenu" role="group" aria-label="First group">
                     <button type="button" class="btn btn-light bg-white fs-6 px-4 py-1 rounded-5"
-                        data-bs-toggle="button">Trending</button>
+                        data-bs-toggle="button">Today</button>
                     <button type="button" class="btn btn-light bg-white fs-6 px-4 py-1 rounded-5"
-                        data-bs-toggle="button">Deals</button>
+                        data-bs-toggle="button">Last Week</button>
                     <button type="button" class="btn btn-light bg-white fs-6 px-4 py-1 rounded-5"
-                        data-bs-toggle="button">Hot</button>
+                        data-bs-toggle="button">Last Month</button>
                     <button type="button" class="btn btn-light bg-white fs-6 px-4 py-1 rounded-5"
                         data-bs-toggle="button">Apple</button>
                     <button type="button" class="btn btn-light bg-white fs-6 px-4 py-1 rounded-5"
@@ -149,13 +75,13 @@
                 <!-- left arrow -->
                 <button type="button" onclick="scrollToLeft()"
                     class="arrow-1 translate-middle-y  arrow-hidden d-none d-lg-block" id="quickMenuLeft">
-                    <img src="../assets/images/icon/other/next-4.svg" style="scale: -1;" alt="arrow">
+                    <img src="frontend/assets/images/icon/other/next-4.svg" style="scale: -1;" alt="arrow">
                 </button>
 
                 <!-- right arrow -->
                 <button type="button" onclick="scrollToRight()" class="arrow-2 translate-custom d-none d-lg-block"
                     id="quickMenuRight">
-                    <img src="../assets/images/icon/other/next-4.svg" alt="arrow">
+                    <img src="frontend/assets/images/icon/other/next-4.svg" alt="arrow">
                 </button>
 
                 <!-- sort by & filter btn -->
@@ -183,7 +109,7 @@
                             data-bs-toggle="button">Popular</button> -->
 
                         <input type="radio" class="btn-check" name="btnradio" id="fbtnradio1" autocomplete="off"
-                            checked>
+                            disabled>
                         <label class="btn bg-custom-1 btn-dark border-0 fs-6 py-1" for="fbtnradio1">Latest</label>
 
                         <input type="radio" class="btn-check" name="btnradio" id="fbtnradio2" autocomplete="off">
@@ -203,7 +129,7 @@
                         <ul class="dropdown-menu bg-custom-1 rounded-4 p-0" style="width: max-content;">
                             <li>
                                 <input type="radio" class="btn-check" name="btnradio" id="fsbtnradio1"
-                                    autocomplete="off" checked>
+                                    autocomplete="off" disabled>
                                 <label class="btn bg-custom-1 btn-dark border-0 fs-6 rounded-0 w-100 py-1 rounded-top-4"
                                     for="fsbtnradio1">Latest</label>
                             </li>
@@ -456,14 +382,14 @@
                 <div class="grid-container">
 
                     <div class="grid-item item-1 card bg-white">
-                        <img src="../assets/images/thumb/16.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/16.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -479,14 +405,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -502,14 +428,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -525,14 +451,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -548,14 +474,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -571,14 +497,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -594,14 +520,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -617,14 +543,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -640,14 +566,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -663,14 +589,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -686,14 +612,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -709,14 +635,14 @@
                     </div>
 
                     <div class="grid-item item-2 card bg-white">
-                        <img src="../assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
+                        <img src="frontend/assets/images/thumb/psuedo.png" class="card-img card-img-top object-fit-cover"
                             style="aspect-ratio: 1/1;" alt="thumbnail-img">
                         <div class="card-btn-div d-flex flex-column position-absolute start-100 translate-end-x">
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/wishlist.svg" alt="add to wishlist">
+                                <img src="frontend/assets/images/icon/main/wishlist.svg" alt="add to wishlist">
                             </span>
                             <span class="card-btn btn btn-danger" data-bs-toggle="button">
-                                <img src="../assets/images/icon/main/cart.svg" alt="add to cart">
+                                <img src="frontend/assets/images/icon/main/cart.svg" alt="add to cart">
                             </span>
                         </div>
                         <div class="card-body">
@@ -814,10 +740,10 @@
             <div class=" col-sm-12 col-md-12 col-lg-9 col-xl-8" style="height: 35px;"></div>
             <div class="payments-div col-sm-12 col-md-12 col-lg-3 col-xl-4 d-flex align-items-center 
                         justify-content-center justify-content-lg-end mt-4 mt-lg-0 gap-3 translate-end-y">
-                <img src="../assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
-                <img src="../assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
-                <img src="../assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
-                <img src="../assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
+                <img src="frontend/assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
+                <img src="frontend/assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
+                <img src="frontend/assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
+                <img src="frontend/assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
             </div>
         </div>
 
@@ -831,16 +757,16 @@
     </footer>
 
     <!-- Bootstrap JavaScript Libraries -->
-    <script src="../assets/js/bootstrap.bundle.js" crossorigin=" anonymous"></script>
+    <script src="frontend/assets/js/bootstrap.bundle.js" crossorigin=" anonymous"></script>
     <!-- Custom Javascript -->
-    <script src="../assets/js/main-script.js"></script>
+    <script src="frontend/assets/js/main-script.js"></script>
 
     <!-- loader js -->
-    <script src="../assets/js/loader.js"></script>
+    <script src="frontend/assets/js/loader.js"></script>
 
     <!-- scroll smoother -->
     <script src="https://unpkg.com/lenis@1.1.19/dist/lenis.min.js"></script>
-    <script src="../assets/js/smoothscroll.js"></script>
+    <script src="frontend/assets/js/smoothscroll.js"></script>
 </body>
 
 </html>
