@@ -9,92 +9,21 @@
     <title>Wishlist | New Tech</title>
 
     <!-- bootstrap css -->
-    <link rel="stylesheet" href="../assets/css/bootstrap.css">
+    <link rel="stylesheet" href="frontend/assets/css/bootstrap.css">
     <!-- custom css -->
-    <link rel="stylesheet" href="../assets/css/main-style.css">
+    <link rel="stylesheet" href="frontend/assets/css/main-style.css">
     <!-- favicon -->
-    <link rel="shortcut icon" href="../assets/images/icon/main/logo.svg" type="image/x-icon">
+    <link rel="shortcut icon" href="frontend/assets/images/icon/main/logo.svg" type="image/x-icon">
     <!-- bootstrap icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <div class="loader-div">
-        <div class="loader"></div>
-    </div>
-
     <!-- navigation bar -->
-    <nav class="navbar-custom navbar navbar-expand-lg navbar-dark sticky-top ">
-        <div class="container pt-2 pb-1">
-            <a class="navbar-brand fw-bold" href="../index.html">
-                <img src="../assets/images/icon/main/logo.svg" class="me-1" alt="LOGO" height="30"
-                    class="d-inline-block align-text-top">
-                NEW TECH
-            </a>
+	<jsp:include page="/frontend/pages/header.jsp" />
 
-            <button class="navbar-toggler shadow-none p-0" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
-                aria-label="Toggle navigation">
-                <span class="btn btn-dark fs-7">MENU</span>
-            </button>
 
-            <div class="offcanvas offcanvas-custom offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
-                aria-labelledby="offcanvasDarkNavbarLabel">
 
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title text-uppercase fw-bold fs-3" id="offcanvasDarkNavbarLabel">Menu</h5>
-                    <button type="button" class="btn-close btn-close-black" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
-                </div>
-
-                <div class="offcanvas-body nav-underline">
-                    <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4 fs-7">
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="../index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="new.html">New</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="shop.html">Shop</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="brands.html">Brands</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-uppercase" aria-current="page" href="login.html">Log in</a>
-                        </li>
-
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase active" aria-current="page" href="wishlist.html">Wish
-                                List</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="cart.html">Cart</a>
-                        </li>
-                        <li class="nav-item d-lg-none">
-                            <a class="nav-link text-uppercase" aria-current="page" href="profile.html">Profile</a>
-                        </li>
-                    </ul>
-                    <div class="d-flex align-items-center gap-2">
-                        <a class="btn border-0 d-none d-lg-block position-relative bg-dark" href="wishlist.html">
-                            <img src="../assets/images/icon/main/wishlist.svg" alt="wishlist" height="20"
-                                style="filter: invert(1);">
-                            <span class="position-absolute translate-middle-x p-6 bg-danger rounded-circle"></span>
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="cart.html">
-                            <img src="../assets/images/icon/main/cart.svg" alt="cart" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                        <a class="btn border-0 d-none d-lg-block position-relative" href="profile.html">
-                            <img src="../assets/images/icon/main/profile.svg" alt="profile" height="20"
-                                style="filter: invert(1);">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
 
     <!-- main section -->
     <section class="main-content pb-5">
@@ -107,7 +36,7 @@
 
                 <button class="btn h-100 rounded-pill position-absolute start-100 translate-end-x px-3 py-2"
                     type="submit">
-                    <img src="../assets/images/icon/main/search.svg" alt="search" height="21"
+                    <img src="frontend/assets/images/icon/main/search.svg" alt="search" height="21"
                         style="filter: invert(1);">
                 </button>
             </form>
@@ -129,7 +58,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/16.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/16.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -158,7 +87,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -187,7 +116,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -216,7 +145,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -245,7 +174,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -274,7 +203,7 @@
                         <div class="cart-item card rounded-4 border-0 p-2 mb-2 mx-0">
                             <div class="row">
                                 <div class="col-4 col-md-3 col-lg-4 h-100">
-                                    <img src="../assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
+                                    <img src="frontend/assets/images/thumb/psuedo.png" class="object-fit-cover mw-100 br-15"
                                         style="aspect-ratio: 1/1;" alt="product">
                                 </div>
                                 <div class="col-8">
@@ -381,10 +310,10 @@
             <div class=" col-sm-12 col-md-12 col-lg-9 col-xl-8" style="height: 35px;"></div>
             <div class="payments-div col-sm-12 col-md-12 col-lg-3 col-xl-4 d-flex align-items-center 
                         justify-content-center justify-content-lg-end mt-4 mt-lg-0 gap-3 translate-end-y">
-                <img src="../assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
-                <img src="../assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
-                <img src="../assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
-                <img src="../assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
+                <img src="frontend/assets/images/payment/visa.svg" style="height: 21px;" alt="visa">
+                <img src="frontend/assets/images/payment/mastercard.svg" style="height: 32px;" alt="mastercard">
+                <img src="frontend/assets/images/payment/americanexpress.svg" style="height: 35px;" alt="american express">
+                <img src="frontend/assets/images/payment/googlepay.svg" style="height: 35px;" alt="google pay">
             </div>
         </div>
 
@@ -398,16 +327,16 @@
     </footer>
 
     <!-- bootstrap js -->
-    <script src="../assets/js/bootstrap.bundle.js"></script>
+    <script src="frontend/assets/js/bootstrap.bundle.js"></script>
     <!-- custom js -->
-    <script src="../assets/js/script.js"></script>
+    <script src="frontend/assets/js/script.js"></script>
 
     <!-- loader js -->
-    <script src="../assets/js/loader.js"></script>
+    <script src="frontend/assets/js/loader.js"></script>
 
     <!-- scroll smoother -->
     <script src="https://unpkg.com/lenis@1.1.19/dist/lenis.min.js"></script>
-    <script src="../assets/js/smoothscroll.js"></script>
+    <script src="frontend/assets/js/smoothscroll.js"></script>
 </body>
 
 </html>

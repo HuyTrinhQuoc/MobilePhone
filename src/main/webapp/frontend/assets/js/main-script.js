@@ -164,7 +164,13 @@ function showPW2() {
     }
 }
 
-// single product page ---------------------------------------------------------------------------
-function singleProductView() {
-    window.location.href = "pages/single-product-view.html";
+
+// 1. Hàm tăng giảm số lượng
+function updateQuantity(change) {
+    let input = document.getElementById('qtyInput');
+    let currentQty = parseInt(input.value);
+    let newQty = currentQty + change;
+    if (newQty >= 1) {
+        input.value = newQty;
+    }
 }

@@ -323,7 +323,7 @@ body .main-content {
     justify-content: center;
     align-items: center;
     border: none;
-    background-color: #00000030;
+    background-color: #000000;
     backdrop-filter: blur(3px);
     transition: background-color 0.4s ease, opacity 0.4s ease;
 }
@@ -581,4 +581,19 @@ body .main-content {
     .grid-container .grid-item .offer {
         font-size: 0.6rem !important;
     }
+}
+
+/* Đảm bảo thẻ cha (.card) có chiều cao bằng nhau trong Grid */
+.grid-item.card {
+    height: 100%;
+}
+
+/* Giới hạn tiêu đề 2 dòng (nếu dài quá sẽ hiện ...) */
+.text-line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Số dòng tối đa */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 3rem; /* Đặt chiều cao cố định để card nào cũng bằng nhau dù tên ngắn */
 }
